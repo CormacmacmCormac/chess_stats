@@ -1,0 +1,17 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# --- Generated analysis output ---
+mistakes*.csv
+*.csv
+
+# --- Input game data (personal PGN exports) ---
+*.pgn
+
+# --- Editor / OS ---
+.idea/
+.vscode/
+.DS_Store
